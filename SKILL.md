@@ -65,8 +65,6 @@ This skill transforms infrastructure requirements into well-structured, tested, 
 - **Cost optimization** — Infracost integration, spot instances, reserved capacity, cleanup automation
 - **Migration** — Terraform version upgrades, SDK v2 → Plugin Framework, OpenTofu compatibility
 
-> For Kubernetes manifest management post-cluster-creation, the parent repo uses Helm charts directly — see `CLAUDE.md` in the repo root.
-> For secrets management in Kubernetes, see the parent repo's Infisical patterns (`docs/secret-management.md`).
 > For database schema design within provisioned databases, see **dba-db-designer-and-tuning**.
 > For security architecture review of the overall system, see **threat-modeler**.
 
